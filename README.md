@@ -39,7 +39,7 @@ The visual theme dynamically changes its central weather illustration depending 
 ## Tech Stack
 
 | Layer | Technologies | Details |
-| :--- | :--- | :--- |
+|---|---|---|
 | **Structure** | Semantic HTML5 | Search container, metrics layout, accessible image tags |
 | **Styling** | Modern CSS3 | Linear gradients, Flexbox grid, subtle elevation shadows, media queries |
 | **Logic** | Vanilla JavaScript (ES6+) | `fetch()`, `async/await`, JSON parsing, dynamic attribute switching |
@@ -68,18 +68,22 @@ weather-dashboard/
 No build tools or bundlers are required.
 
 ### 1. Clone the repository
+
 ```bash
 git clone https://github.com/syedabsar99/weather-dashboard.git
 ```
 
 ### 2. Open locally
+
 Launch `index.html` in your browser:
+
 ```bash
 cd weather-dashboard
 start index.html
 ```
 
 Or run via any static web server:
+
 ```bash
 npx serve .
 # or
@@ -95,8 +99,8 @@ python -m http.server 8080
 - **Education**: Bachelor of Computer Applications (BCA), Chandigarh University (8.35 SGPA)
 - **Portfolio**: [syedabsar99.github.io/portfolio](https://syedabsar99.github.io/portfolio/)
 - **GitHub**: [@syedabsar99](https://github.com/syedabsar99)
-- **LinkedIn**: [linkedin.com/in/syed-noor-ul-absar-7b6408365](https://www.linkedin.com/in/syed-noor-ul-absar-7b6408365/)
-- **Email**: syedabsar99@gmail.com
+- **LinkedIn**: [linkedin.com/in/syednoorulabsar](https://www.linkedin.com/in/syednoorulabsar/)
+- **Email**: [syedabsar99@gmail.com](mailto:syedabsar99@gmail.com)
 
 ---
 
